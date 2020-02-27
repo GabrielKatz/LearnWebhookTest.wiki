@@ -1,3 +1,3 @@
 This is a test for azure webhooks.
 
-Yusss!
+Yusss! The hook is triggered.
